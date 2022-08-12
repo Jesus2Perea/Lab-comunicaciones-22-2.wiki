@@ -41,3 +41,10 @@ Mide la distancia a un objeto un rango de 10 a 80cm, utiliza un haz de luz infra
 Genera un giro de casi una vuelta completa, variando la resistencia de manera lineal, proporcional al ángulo de giro relativo (para este tipo de aplicación no deben usarse los potenciómetros con escala logarítmica). La posición angular medida de esta forma es de tipo absoluto y la salida es de tipo analógico.
 
 ![](https://scontent.fbog8-1.fna.fbcdn.net/v/t1.6435-9/162790873_4194433693923281_1797988380044441966_n.png?_nc_cat=100&ccb=1-7&_nc_sid=730e14&_nc_eui2=AeHmUtegXgqC3GgzOEYBp0zlh-QMviycuguH5Ay-LJy6C6pgu-gPkrAwzz5cYhxwzv6nrBU85hX9Qs3miXcWUlLv&_nc_ohc=jlY2WMmv90gAX9qjlox&_nc_ht=scontent.fbog8-1.fna&oh=00_AT-Q5U021TytzHMpffbnqb1ip3H30egzsonwrXJUFUjOpA&oe=631C7AD9)
+
+## Referencias:
+* Curso Electricidad Industrial. (2021). Retrieved 12 August 2022, from https://www.facebook.com/CursoElectricidadIndustrial/posts/2781624952152986
+* Modulo Convertidor 6 en 1 USB a RS232 y RS485 - Moviltronics. (2022). Retrieved 12 August 2022, from https://moviltronics.com/tienda/modulo-convertidor-6-en-1-usb-a-rs232-y-rs485/
+* Piganti, A. (2015). Conectar un Sensor de distancia SHARP GP2Y0A21. Retrieved 12 August 2022, from http://diwo.bq.com/conectar-un-sensor-de-distancia-sharp-gp2y0a21/
+* Project#05 Using LM35 / LM34 - myscratchbooks - shop53002.lemaprod.com. (2022). Retrieved 12 August 2022, from https://shop53002.lemaprod.com/content?c=lm34%20temperature%20sensor%20arduino&id=20
+* Weis, O. (2020). RS232. Ajustes y configuración del protocolo serie. Retrieved 12 August 2022, from https://www.serial-port-monitor.org/es/articles/serial-communication/rs232-interface/#:~:text=de%20enlace%20RS232-,¿Qué%20es%20el%20protocolo%20RS232%3F,de%20la%20conexión%20serie%20RS232.
