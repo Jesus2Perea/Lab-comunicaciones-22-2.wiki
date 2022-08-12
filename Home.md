@@ -9,6 +9,7 @@ La especificación formal del protocolo RS232 lo define como una interfaz de tra
 
 ### Formato de Protocolo
 ![](https://www.serial-port-monitor.org/images/upload/articles/products/spm/rs232/6.jpg)
+
 Un mensaje entregado a través del protocolo RS232 comienza enviando un bit de inicio "0". Seguido por siete bits de datos ASCII con un bit de paridad agregado para realizar la verificación. Los bits de paridad determinan la validez del mensaje. La transmisión finaliza con un bit de parada binario "1". Generalmente se envían uno o dos bits de parada.
 
 En el diagrama anterior, el carácter ASCII "A" se transmite con un flujo binario en serie de "1" y "0". Hay un retraso predeterminado entre la transmisión de cada bit cuando la línea se considera inactiva.
