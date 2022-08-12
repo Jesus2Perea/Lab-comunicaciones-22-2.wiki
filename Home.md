@@ -2,7 +2,7 @@ Welcome to the Protocolo-Rs232 wiki!
 
 Materiales a usar:
 
-**Sensor de Temperatura. **
+**Sensor de Temperatura.**
 Se usa para medir la temperatura ambiente, mínimas y máximas.
 ![](https://sites.google.com/site/myscratchbooks/_/rsrc/1391383842180/home/projects/project-05-using-lm35-lm34/LM34DZ.png)
 
