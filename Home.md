@@ -16,6 +16,17 @@ En el diagrama anterior, el carácter ASCII "A" se transmite con un flujo binari
 
 ## Materiales a usar:
 
+**Modulo Convertidor 6 en 1 USB a RS232 y RS485**
+* Súper compatibilidad. Soporte completo para win8, para WinXP, para Win2k, para WinCE, para Linux, para sistemas Mac, 32, 64 sistema.
+* Tamaño ultra-pequeño: el tablero es sólo 3.5*1.8 cm. Incluso en esos dos puertos USB en una distancia muy estrecha los portátiles se pueden colocar fácilmente por el lado dos.
+* Salida de potencia: puede utilizar este módulo para la fuente de alimentación del sistema de microcontrolador, depuración conveniente. 5V-500mA o 3.3V-100mA.
+* Protección excesiva: fusible de autorecuperación a bordo, incluso si el circuito corto positivo y negativo no dañará la placa de circuito o la computadora. Si hay un cortocircuito o corriente superior a 500ma, el fusible desconecta automáticamente, para ser restaurado, el circuito de estado no acortado vuelve a la normalidad. Proteger efectivamente la seguridad de su computadora.
+* Cuatro niveles de conversión del sistema de libertad: un diseño de circuito único, USB, TTL, RS232, conversión de libertad RS485, conmutada por el interruptor para lograr física, conveniente y fiable, sin interferencia.
+* Indicador de transceptor: cuando la línea serie para enviar o recibir los LED del transceptor de línea de datos LED se encenderá, fácil de depurar.
+* Comunicaciones de alta velocidad: tasa baud de hasta 2mbps.
+* 3.3 V y 5 V salida compatible.
+![](https://moviltronics.com/wp-content/uploads/2018/07/2247-thickbox_default-Modulo-Convertidor-6-en-1-USB-a-RS232-y-RS485-600x600.jpg)
+
 **Sensor de Temperatura.**
 Se usa para medir la temperatura ambiente, mínimas y máximas.
 
