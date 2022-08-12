@@ -25,6 +25,7 @@ En el diagrama anterior, el carácter ASCII "A" se transmite con un flujo binari
 * Indicador de transceptor: cuando la línea serie para enviar o recibir los LED del transceptor de línea de datos LED se encenderá, fácil de depurar.
 * Comunicaciones de alta velocidad: tasa baud de hasta 2mbps.
 * 3.3 V y 5 V salida compatible.
+
 ![](https://moviltronics.com/wp-content/uploads/2018/07/2247-thickbox_default-Modulo-Convertidor-6-en-1-USB-a-RS232-y-RS485-600x600.jpg)
 
 **Sensor de Temperatura.**
