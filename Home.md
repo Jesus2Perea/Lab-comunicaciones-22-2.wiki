@@ -1,4 +1,4 @@
-# Welcome to the Protocolo-Rs232 wiki!
+# Bienvenidos al Protocolo-Rs232: wiki!
 Laboratorio de comunicación RS232
 El siguiente descripción del laboratorio desarrolla la un protocolo de comunicación que permita la transmisión entre dos sistemas para realizar el intercambio de datos de manera ordenada entre un computador y un sistema embebido como es el caso de este proyecto una tarjeta STM32F676zi. De esta manera el grupo de trabajo desarrollo un protocolo que permita la comunicación entre un sistema embebido y un computador por RS232.
 El protocolo debe permitir la lectura continua del valor de la variable de acuerdo al botón seleccionado (B1, B2, B3 ó B4). Cuando se seleccione el 
@@ -59,6 +59,10 @@ _Montaje del laboratorio_
 ![WhatsApp Image 2022-08-12 at 3 11 37 PM](https://user-images.githubusercontent.com/94648581/184439476-15a876fe-623e-4806-b334-8e54727fee6e.jpeg)
 _Interfaz Grafica_
 
+## Conclusiones
+* Se identifico las conexiones en Rx y Tx para la recepción y transmisión respectivamente, usando el modulo de conexion usb a RS232 descrito arriba.
+
+* Se adaptaron y linealizaron los sensores para que la transmicion de datos se diera correctamente y asi gracias a codificacion los resultados respectivos se guardaran en un banco de datos, o como se puede ver en la guia al seleccionar el boton B4 los datos se actualizaron consecutivamente 3 veces.
 
 ## Referencias:
 * Curso Electricidad Industrial. (2021). Retrieved 12 August 2022, from https://www.facebook.com/CursoElectricidadIndustrial/posts/2781624952152986
