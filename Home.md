@@ -1,5 +1,18 @@
 # Welcome to the Protocolo-Rs232 wiki!
 
+## Protocolo RS232
+La comunicación serie RS232 no desaparecerá en poco tiempo. A pesar de las innovaciones en [comunicación serie](https://www.serial-port-monitor.org/es/articles/serial-communication/) que han introducido otros protocolos como USB, WiFi y Ethernet, la comunicación RS232 aún es muy usada. Hay varias razones para esa longevidad del protocolo RS232. Una de ellas es que tiene mejor resistencia al ruido de línea que otros protocolos. El protocolo de comunicación RS232 también es mejor para transmitir señales a distancias más largas que las señales generadas por dispositivos I2C o TTL. También es compatible como estándar con muchos ordenadores y fabricantes de periférico de hardware.
+
+La especificación formal del protocolo RS232 lo define como una interfaz de transmisión de datos binarios en serie entre el equipo DTE y el equipo DCE. Un DTE o equipo de terminal de datos, como un ordenador, se encuentra en un extremo de la conexión serie RS232. El equipo de comunicación de datos (DCE), como un módem, se encuentra en el otro extremo de la conexión.
+
+![](https://www.serial-port-monitor.org/images/upload/articles/products/spm/rs232/1.jpg)
+
+### Formato de Protocolo
+![](https://www.serial-port-monitor.org/images/upload/articles/products/spm/rs232/6.jpg)
+Un mensaje entregado a través del protocolo RS232 comienza enviando un bit de inicio "0". Seguido por siete bits de datos ASCII con un bit de paridad agregado para realizar la verificación. Los bits de paridad determinan la validez del mensaje. La transmisión finaliza con un bit de parada binario "1". Generalmente se envían uno o dos bits de parada.
+
+En el diagrama anterior, el carácter ASCII "A" se transmite con un flujo binario en serie de "1" y "0". Hay un retraso predeterminado entre la transmisión de cada bit cuando la línea se considera inactiva.
+
 ## Materiales a usar:
 
 **Sensor de Temperatura.**
