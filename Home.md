@@ -1,5 +1,16 @@
 # Welcome to the Protocolo-Rs232 wiki!
 
+Laboratorio de comunicación RS232
+![proyecto](https://user-images.githubusercontent.com/94648581/184439261-226c9086-965e-4e48-a751-5bc9f363e711.jpg)
+_Montaje del laboratorio_
+
+![WhatsApp Image 2022-08-12 at 3 11 37 PM](https://user-images.githubusercontent.com/94648581/184439476-15a876fe-623e-4806-b334-8e54727fee6e.jpeg)
+_Interfaz Grafica_
+### Esquemático del circuito
+
+![Esquematicolab1_1](https://user-images.githubusercontent.com/94648581/184437354-83aa58c7-c5b4-4f81-9f44-d5b1d638b449.jpg)
+
+
 ## Protocolo RS232
 La [comunicación serie RS232](https://www.serial-port-monitor.org/es/articles/serial-communication/rs232-interface/#:~:text=de%20enlace%20RS232-,¿Qué%20es%20el%20protocolo%20RS232%3F,de%20la%20conexión%20serie%20RS232.) no desaparecerá en poco tiempo. A pesar de las innovaciones en comunicación serie que han introducido otros protocolos como USB, WiFi y Ethernet, la comunicación RS232 aún es muy usada. Hay varias razones para esa longevidad del protocolo RS232. Una de ellas es que tiene mejor resistencia al ruido de línea que otros protocolos. El protocolo de comunicación RS232 también es mejor para transmitir señales a distancias más largas que las señales generadas por dispositivos I2C o TTL. También es compatible como estándar con muchos ordenadores y fabricantes de periférico de hardware.
 
