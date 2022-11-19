@@ -1,6 +1,4 @@
-# Bienvenidos al Protocolo-Rs232: wiki!
-
-Repositorio de los laboratorios de comunicaciones de la UMNG
+# Bienvenidos al Repositorio de los laboratorios de comunicaciones de la UMNG
 
 Intregantes:
 
