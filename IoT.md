@@ -91,7 +91,7 @@ Características principales
 SOIC8.
 
 ### Esquematico
-![](https://i.ibb.co/g6JxQWw/esquematico3.png)
+![](https://i.ibb.co/rQ1v4XG/esquematico3.png)
 
 ## Resultados
 
