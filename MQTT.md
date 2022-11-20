@@ -66,16 +66,59 @@ Especificaciones:
 * Voltaje de trabajo 3.3VDC.
 * Energía y datos  via conector microUSB 5VDC.
 
+La RFID es un sistema de identificación de productos que puede parecer similar al código de barras tradicional pero cuenta con grandes ventajas. A diferencia del código de barras, que utiliza la imagen para identificar una etiqueta colocada en un producto, la RFID utiliza las ondas de radio para comunicarse con un microchip, que puede estar montado sobre gran cantidad de soportes, como por ejemplo un [tag o etiqueta RFID](https://www.tecnipesa.com/productos/etiquetas-rfid), una tarjeta o un transpondedor. Es posible que no seas consciente de ello, pero en tu día a día, probablemente estarás utilizando algún sistema con tecnología RFID. Al realizar el pago automático de parkings y autopistas, cuando utilizas una tarjeta de acceso o al comprar una camisa, probablemente estarás usando la tecnología de identificación por radiofrecuencia o RFID.
 
-### Esquematico
+![](https://www.sigmaelectronica.net/wp-content/uploads/2017/04/RFID-RC522_01.jpg)
+
+Este modulo integra un chip de comunicación de lectura y escritura sin contacto a 13.56MHZ, caracterizado por manejar tramas según el estándar ISO14443A. Como agregado soporta algoritmo de encripcion CRYPTO1, y [productos RFID](https://www.sigmaelectronica.net/categoria-producto/rfid/dispositivos-rfid/).
+Características:
+
+* Voltaje de operación: 3.3V.
+* Corriente :10-13mA.
+* Corriente en reposo: <80uA.
+* Corriente pico: <30mA.
+* Frecuencia de operación: 13.56MHz.
+* :Dimensiones 40mm×60mm.
+* Temperatura de operación: -20 to +80°C.
+* Humedad relativa: 5%-95%.
+* Interfaz SPI.
+
+Un servomotor es un actuador rotativo o motor que permite un control preciso en términos de posición angular, aceleración y velocidad, capacidades que un motor normal no tiene. En definitiva, utiliza un motor normal y lo combina con un sensor para la retroalimentación de posición.
+
+![](https://www.sigmaelectronica.net/wp-content/uploads/imported/ADAFR-155-1-600x450.jpg)
+
+servomotor estándar de alto torque, puede girar aproximadamente 180° (90° en cada dirección). Puede utilizar cualquier código de servomotores o librería para controlarlo. Tenga en cuenta que los anchos de pulso del servomotor predeterminados, pueden no proporcionarle 180 grados completos de movimiento. En ese caso, verifique si puede configurar su servo controlador a longitudes de pulso personalizadas.
+
+Especificaciones:
+
+Voltaje de alimentación: 4.8V – 6V DC max.
+Velocidad promedio: 0.2seg/60grados (@ 4.8V), 0.16seg/60grados (@ 6V).
+Torque: 6.5kg-cm max.
+Dimensiones: (L x W x H) 40 x 20x 38 mm.
+
+
+### Esquemático
 ![](https://i.ibb.co/zVHvdkT/proytectofinal.png)
 
-## Resultados
+## Resultados:
+
+![](https://i.ibb.co/XCBFCYM/Imagen-de-Whats-App-2022-11-20-a-las-18-37-04.jpg)
+
+En la anterior imagen se puede visualizar como a través del modulo RFID, y por codificación de cada código hexadecimal de las tarjetas utilizadas da acceso a una puerta simulada a través de un led el cual se prende y apaga como lo haría la puerta cerrando y abriendo automáticamente por un sistema motorizado.
+
+![](https://i.ibb.co/VxsZZFV/Imagen-de-Whats-App-2022-11-20-a-las-18-37-041.jpg)
+
+Se puede ver un montaje a escala con 3 leds simulando cada motor de una puerta, esto para no quemar la tarjeta de desarrollo y un motor para ver como se daría el control.
+
+![](https://i.ibb.co/X2x6Xk6/Imagen-de-Whats-App-2022-11-20-a-las-18-37-042.jpg)
+
+Por ultimo se visualiza, como por medio de el monitor serial de Arduino se da el correcto acceso para diferentes tarjetas de acceso.
+
+## Conclusiones:
+Dado a la dificultad con la tarjeta de desarrollo se tuvo inconvenientes con el control IOT, dado a que la tarjeta surgían errores frecuentes de compilación del código, los datos no ingresaban correctamente a Ubidots o se quedaban en constante bucle dando que no se visualizara el cierre y apertura de las puertas. 
 
 ## Referencias:
 
 ¿Qué es el Internet de las cosas (IoT)?. (2022). from https://www.oracle.com/co/internet-of-things/what-is-iot/
-"SENSOR DE HUMEDAD Y TEMPERATURA DHT11", MACTRONICA. [Online]. Available: https://www.mactronica.com.co/sensor-de-humedad-y-temperatura-dht11. 
-"Modulo Wifi Nodemcu V3 Esp8266 Arduino", embtronik. [Online]. Available: https://www.embtronik.com/producto/modulo-wifi-nodemcu-v3-esp8266-arduino/.
-"Construcción de un sensor de humedad de suelo – Automatismos Mar del Plata", Automatismos-mdq.com.ar. [Online]. Available: https://www.automatismos-mdq.com.ar/blog/2020/11/construccion-de-un-sensor-de-humedad-de-suelo.html.
+Aula21, Ed., “Qué es un servomotor, para qué sirve y cómo funciona,” aula21, 17-Oct-2022. [Online]. Available: https://www.cursosaula21.com/que-es-un-servomotor/. 
 L. Llamas, “¿Qué es mqtt? Su Importancia como protocolo iot,” Luis Llamas, 17-Apr-2019. [Online]. Available: https://www.luisllamas.es/que-es-mqtt-su-importancia-como-protocolo-iot/.
