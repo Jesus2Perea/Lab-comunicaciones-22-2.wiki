@@ -87,6 +87,11 @@ El video del funcionamiento se dejara dentro de la carpeta asignada para el resp
 
 El internet de las cosas puede ser una herramienta muy útil y eficaz en muchos casos, con esta herramienta podremos obtener información fácilmente almacenándolas en una nube para su posterior estudio y no solo queda acá pues podremos configurarla de forma que nos mande alertas por correo electrónico o por SMS en ciertas circunstancias bajo ciertos requisitos. En nuestro laboratorio implementamos la plataforma IoT Ubidost para poder hacer lo ya mencionado, para conectarnos a ubidost y censar los datos usamos la tarjeta de desarrollo ESP Wroom ESP322, para su comunicación con ubidost usamos el protocolo MQTT por medio del WIFI, su comunicación solo estará correcta si se programa con el token y variables que nos proporciona la plataforma. Para poder usar el protocolo se instaló una librería de ubidost que nos brinda el código para efectuar la comunicación correcta, por ultimo como ya mencionamos configuramos la alertas, la primera alerta se activa cuando la plataforma registra que la humedad de suelo esta por encima de 8(suelo con mucha humedad) cuando pasen más de 4 minutos, la segunda alerta se activa cuando se detecta una temperatura superior a los 40°C y por ultima la tercera alerta se activa cuando la humedad supere el 90%. Todos los factores antes mencionados afectan el cultivo de tomates por tal motivo tiene que ser alertado el usuario.
 
+## Concluciones:
+
+Para poder generar una optima comunicación con el protocolo MQTT se debe implementar el token que proporciona la plataforma y de igual forma se debe implementar el "API_Label" de cada variable a la que se le desea enviar los datos censados lo que se le llamaría como "publish", y de igual forma ocurre a la hora de recibir algún dato de la plataforma a lo que se le llama "subscribe"
+
+
 ## Referencias:
 
 ¿Qué es el Internet de las cosas (IoT)?. (2022). from https://www.oracle.com/co/internet-of-things/what-is-iot/
